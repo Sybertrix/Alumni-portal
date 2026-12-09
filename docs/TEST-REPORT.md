@@ -13,7 +13,8 @@
 | Playwright with intercepted API | Passed. Alumnus admin-route rejection and user markup rendered as text. The browser test used an intercepted Supabase API. |
 | Native PostgreSQL 17 | Passed. Migration applied with disposable Supabase-shaped Auth and Storage tables. SQL assertions covered pending and anonymous users, metadata and role escalation, author spoofing, unsafe URLs, message access including admin isolation, avatar ownership and blocking, write quotas, directory opt-out, community interactions, RSVPs, notifications, analytics and audit entries. |
 | Full local Supabase integration | Blocked. Three Playwright integration tests were skipped. The Supabase database image pull stalled and exhausted the environment's available storage during retry. |
-| Hosted Supabase and Hostinger | Unverified. The project URL was supplied, but operator access, frontend publishable key, Google provider and SMTP were unavailable. The migration was applied only to standalone local PostgreSQL. |
+| Hosted Supabase | Migration `20261209075310_network` applied. Verified RLS on 14 tables, 33 public-schema policies, the Auth signup trigger, the private avatar bucket, and Realtime publication for messages and notifications. Verified the member read and admin RPC deny checks without an admin identity. Email confirmation is enabled. Google OAuth, SMTP delivery and end-to-end live flows remain unverified. |
+| Hostinger | Deployment and deployed headers remain unverified. |
 | Visual mockup conformance | Unverified. The approved mockup was unavailable. The implemented responsive layout uses the officially supplied logo and campus photography. |
 
 ## Reproduce
